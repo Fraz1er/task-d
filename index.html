@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors Practice - Task D</title>
+    <link rel="stylesheet" href="style.css">
+    <!--
+    Author: Igor Smirnov
+    Date: 2025-10-06
+    -->
+</head>
+<body>
+    <header>
+        <h1>CSS Selectors Practice</h1>
+        <h2>Mastering Different Selector Types</h2>
+    </header>
+
+    <main>
+        <section class="content-section">
+            <h3>Element Selectors</h3>
+            <p>This paragraph demonstrates element selector styling. Element selectors target all instances of a specific HTML element.</p>
+            <p>This is another paragraph showing consistent styling across all paragraph elements using element selectors.</p>
+        </section>
+
+        <section class="content-section highlight-box">
+            <h3>Class Selectors</h3>
+            <div class="box primary-box">
+                <p>This div uses the .box class selector for styling.</p>
+            </div>
+            <div class="box secondary-box">
+                <p>This div also uses the .box class but with additional classes for variation.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h3>ID Selector</h3>
+            <p id="special-message">This paragraph uses an ID selector for unique styling. IDs should be used sparingly for truly unique elements.</p>
+        </section>
+
+        <section class="content-section">
+            <h3>Group Selectors</h3>
+            <p>Group selectors allow multiple elements to share the same styles.</p>
+            <ul class="feature-list">
+                <li>List item one</li>
+                <li>List item two</li>
+                <li>List item three</li>
+                <li>List item four</li>
+            </ul>
+        </section>
+
+        <section class="content-section">
+            <h3>Attribute Selectors</h3>
+            <p>Links with different attributes:</p>
+            <a href="https://example.com" target="_blank">Visit Example (opens in new tab)</a><br>
+            <a href="https://google.com">Visit Google (same tab)</a><br>
+            <a href="#internal-link">Internal Page Link</a>
+            
+            <div class="image-container">
+                <img src="https://via.placeholder.com/300x150" alt="Example placeholder image">
+                <img src="image2.jpg" alt="Descriptive alt text for accessibility">
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h3>Descendant Selectors</h3>
+            <div class="nested-container">
+                <p>This paragraph is directly inside nested-container.</p>
+                <div>
+                    <p>This paragraph is nested deeper inside nested-container.</p>
+                    <ul>
+                        <li>Nested list item 1</li>
+                        <li>Nested list item 2</li>
+                        <li>Nested list item 3</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 CSS Selectors Practice. All rights reserved.</p>
+    </footer>
+</body>
+</html>
